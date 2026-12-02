@@ -1,0 +1,46 @@
+{
+  "name": "@argorant/piece-unlimitedemailfinder",
+  "version": "1.0.0",
+  "description": "Unlimited Email Finder piece for Activepieces. Find a work email from a name and a company domain, one person or a whole list. Every plan is unlimited; plans differ only in speed.",
+  "type": "commonjs",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "license": "MIT",
+  "author": "Unlimited <support@argorant.com> (https://unlimitedemailfinder.com)",
+  "homepage": "https://unlimitedemailfinder.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/argorant/activepieces-piece-unlimitedemailfinder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/argorant/activepieces-piece-unlimitedemailfinder/issues",
+    "email": "support@argorant.com"
+  },
+  "keywords": [
+    "activepieces",
+    "activepieces-piece",
+    "unlimited-email-finder",
+    "email-finder",
+    "find-email",
+    "work-email",
+    "email-lookup",
+    "lead-enrichment"
+  ],
+  "dependencies": {
+    "@activepieces/pieces-common": "workspace:*",
+    "@activepieces/pieces-framework": "workspace:*",
+    "@activepieces/core-piece-types": "workspace:*",
+    "@activepieces/core-utils": "workspace:*"
+  },
+  "devDependencies": {
+    "tslib": "2.6.2",
+    "vitest": "5.0.5"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.lib.json && cp package.json dist/",
+    "bundle": "node ../../../../dist/packages/cli/src/index.js pieces bundle",
+    "lint": "eslint 'src/**/*.ts'",
+    "pack:npm": "node scripts/pack.mjs",
+    "test": "vitest run"
+  }
+}
